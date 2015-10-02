@@ -10,4 +10,4 @@ Enter GitHub, the most popular git hosting service provider in the world. They c
 
 But that's a bried overview of what git and what git service providers are. Let's actually do shit now.
 
-[Totally awesome tutorial right here though.](https://try.github.io/levels/1/challenges/1). 
+[Totally awesome tutorial right here though.](https://try.github.io/levels/1/challenges/1)
