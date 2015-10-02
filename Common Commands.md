@@ -18,7 +18,9 @@ Below are some common commands that'll help you get started contributing to a pr
 ## How to push your code to the repo
 
 > git add -A
+
 > git commit -m 'Your message here'
+
 > git push origin [your_branch]
 
 Will add more as I see necessary.
